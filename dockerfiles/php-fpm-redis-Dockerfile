@@ -1,4 +1,4 @@
-FROM wordpress:7.1.4-php8.5-fpm-alpine@sha256:9b185c8ad199f7505ad836c3cdc2eb279108cc68f39fa6cc3648d3134a19c292
+FROM wordpress:7.2.0-php8.5-fpm-alpine@sha256:1e760424827adc0a453080efa9d5101883c81fcda75eb361dbc328d51d47f464
 
 RUN apk add --no-cache fcgi
 
